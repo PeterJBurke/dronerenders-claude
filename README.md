@@ -2,8 +2,8 @@
 
 Interactive 3D renders of the StackF765 flight controller, published with GitHub Pages:
 
-- Drone view: https://peterjburke.github.io/dronerenders-claude/fc/
-- Board view: https://peterjburke.github.io/dronerenders-claude/fc/board.html
+- Drone view: https://peterjburke.github.io/boards/stackf765-renders/fc/
+- Board view: https://peterjburke.github.io/boards/stackf765-renders/fc/board.html
 - Comparison with the Matek F405-WMO: `fc/compare-upper.html`, `fc/compare-lower.html`
 
 This site holds renders only. The design files and documentation are in
